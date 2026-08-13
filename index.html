@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab Results Made Clear</title>
+    <meta
+      name="description"
+      content="A low-fidelity educational prototype for understanding lab results in plain language."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/prototype.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="prototype-card" aria-label="Lab results prototype">
+        <!-- Screen 1: Upload -->
+        <section class="screen" data-screen="upload">
+          <div class="hero">
+            <div class="eyebrow">🩺 Educational prototype</div>
+            <h1>Lab Results Made Clear</h1>
+            <p>Understand your lab results in plain language with a calm, simple overview designed for a classroom presentation.</p>
+          </div>
+
+          <div class="upload-panel">
+            <div class="drop-zone" tabindex="0">
+              <strong>Drag and drop a lab report here</strong>
+              <span>or select a file to preview the experience.</span>
+            </div>
+            <div class="button-row">
+              <button id="upload-button" class="upload-btn" type="button">Upload Lab Result</button>
+            </div>
+            <p class="note">This tool provides educational explanations and does not replace medical advice.</p>
+          </div>
+        </section>
+
+        <!-- Screen 2: Plain-language explanation -->
+        <section class="screen" data-screen="results">
+          <div class="hero">
+            <div class="eyebrow">📋 Plain-language summary</div>
+            <h1>Here is a sample result breakdown</h1>
+            <p>These explanations are simplified for learning and should be reviewed with a healthcare professional.</p>
+          </div>
+
+          <div class="results-grid">
+            <article class="result-card">
+              <div class="meta-row">
+                <h3>Hemoglobin</h3>
+                <span class="result-pill low">Slightly Low</span>
+              </div>
+              <p><strong>Result:</strong> 11.8 g/dL</p>
+              <p>Hemoglobin carries oxygen throughout your body. A slightly low level may suggest mild anemia, but your healthcare provider should interpret this together with your other lab results.</p>
+            </article>
+
+            <article class="result-card">
+              <div class="meta-row">
+                <h3>White Blood Cell Count</h3>
+                <span class="result-pill normal">Normal</span>
+              </div>
+              <p><strong>Result:</strong> 7.2</p>
+              <p>Your white blood cell count appears within a typical range, which can suggest that your body is not showing obvious signs of infection at this time.</p>
+            </article>
+          </div>
+
+          <div class="button-row">
+            <button id="continue-button" class="primary-btn" type="button">Continue</button>
+          </div>
+        </section>
+
+        <!-- Screen 3: Next steps -->
+        <section class="screen" data-screen="next-steps">
+          <div class="hero">
+            <div class="eyebrow">💬 Helpful next steps</div>
+            <h1>Questions to Ask Your Healthcare Provider</h1>
+          </div>
+
+          <div class="info-card">
+            <ul class="list-check">
+              <li>What does this result mean for my health?</li>
+              <li>Do I need additional testing?</li>
+              <li>Should I change my diet or medication?</li>
+              <li>When should I repeat this test?</li>
+            </ul>
+          </div>
+
+          <div class="info-card" style="margin-top: 16px;">
+            <h3>Trusted Resources</h3>
+            <div class="resource-list">
+              <a href="#" target="_blank" rel="noreferrer">MedlinePlus</a>
+              <a href="#" target="_blank" rel="noreferrer">Mayo Clinic</a>
+              <a href="#" target="_blank" rel="noreferrer">CDC</a>
+            </div>
+          </div>
+
+          <div class="button-row">
+            <button id="back-button" class="secondary-btn" type="button">Back to Home</button>
+          </div>
+        </section>
+
+        <p class="footer-note">Prototype for educational purposes only — not a medical device.</p>
+      </section>
+    </main>
+
+    <script type="module" src="/src/prototype.js"></script>
+  </body>
+</html>
